@@ -12,6 +12,11 @@
 
 ### 2.1. Матрица принятия решений
 
+![Decision Matrix](docs/decision_matrix.png)
+
+Исходный файл таблицы для редактирования в diagrams.net:
+[decision_matrix.drawio](docs/decision_matrix.drawio)
+
 | Критерий | Вес | PostgreSQL | MongoDB |
 |---|---:|---:|---:|
 | ACID-транзакции | 0.30 | 5 | 3 |
